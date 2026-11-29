@@ -22,7 +22,7 @@ Clone with submodules: `git clone --recurse-submodules https://github.com/codex-
 | `Module.Settings` | [Module.Settings](https://github.com/codex-alchemist-dev/Module.Settings) | Typed, scoped settings registry with validation and approval tiers | Extracted, pushed |
 | `Module.Setup` | [Module.Setup](https://github.com/codex-alchemist-dev/Module.Setup) | Headless setup plan model, validation, secret-reference and template rules | Extracted, pushed |
 | `Module.Status` | [Module.Status](https://github.com/codex-alchemist-dev/Module.Status) | Health and status vocabulary: named checks, overall state, status text | Extracted, pushed |
-| `Module.Tabula` | [Module.Tabula](https://github.com/codex-alchemist-dev/Module.Tabula) | Tamper-evident audit log: hash chains, verifier, retention policy | Extracted, pushed |
+| `Module.Tabula` | [Module.Tabula](https://github.com/codex-alchemist-dev/Module.Tabula) | Tamper-evident audit log: hash chains, verifier, operation vocabulary, retention rules, reason-tagged access-grant payloads, anchor contract | Extracted, v0.1.0 (merged; tag pending) |
 | `Module.Telemetry` | [Module.Telemetry](https://github.com/codex-alchemist-dev/Module.Telemetry) | Crash and telemetry logic: consent, fingerprinting, grouping, redaction | Extracted, pushed |
 | `Module.Testing` | [Module.Testing](https://github.com/codex-alchemist-dev/Module.Testing) | Shared test kit: seeds, deterministic ids, fake clock | Extracted, pushed |
 | `Module.Portability` | [Module.Portability](https://github.com/codex-alchemist-dev/Module.Portability) | Import and export library: canonical JSON, bundle manifests and signing, archive and XML guards, import limits, secret scanning, staging | Extracted, first slice (design doc 85 section 3d) |
