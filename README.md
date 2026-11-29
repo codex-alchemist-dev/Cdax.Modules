@@ -26,6 +26,6 @@ Clone with submodules: `git clone --recurse-submodules https://github.com/codex-
 | `Module.Telemetry` | [Module.Telemetry](https://github.com/codex-alchemist-dev/Module.Telemetry) | Crash and telemetry logic: consent, fingerprinting, grouping, redaction | Extracted, pushed |
 | `Module.Testing` | [Module.Testing](https://github.com/codex-alchemist-dev/Module.Testing) | Shared test kit: seeds, deterministic ids, fake clock | Extracted, pushed |
 | `Module.Portability` | [Module.Portability](https://github.com/codex-alchemist-dev/Module.Portability) | Import and export library: canonical JSON, bundle manifests and signing, archive and XML guards, import limits, secret scanning, staging | Extracted, first slice (design doc 85 section 3d) |
-| `Module.Screening` | [Module.Screening](https://github.com/codex-alchemist-dev/Module.Screening) | Screening module (placeholder, design doc 73 PROPOSED) | Planned |
+| `Module.Screening` | [Module.Screening](https://github.com/codex-alchemist-dev/Module.Screening) | Untrusted-content screening: sniffing, polyglot signals, archive preflight, verdict policy (design doc 73 PROPOSED) | Extracted (doc 73 PROPOSED) |
 
 Licence: AGPL-3.0-only, copyright The Bazaar Authors. Module repos may state their own module-exception terms in their README.
