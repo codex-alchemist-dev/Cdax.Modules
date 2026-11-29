@@ -16,9 +16,9 @@
 [submodule "modules/Module.Conduit"]
 	path = modules/Module.Conduit
 	url = https://github.com/codex-alchemist-dev/Module.Conduit.git
-[submodule "modules/Module.Constellation"]
-	path = modules/Module.Constellation
-	url = https://github.com/codex-alchemist-dev/Module.Constellation.git
+[submodule "modules/Constellation.Renderer"]
+	path = modules/Constellation.Renderer
+	url = https://github.com/codex-alchemist-dev/Constellation.Renderer.git
 [submodule "modules/Module.Identity"]
 	path = modules/Module.Identity
 	url = https://github.com/codex-alchemist-dev/Module.Identity.git
@@ -61,3 +61,9 @@
 [submodule "modules/Module.Screening"]
 	path = modules/Module.Screening
 	url = https://github.com/codex-alchemist-dev/Module.Screening.git
+[submodule "modules/Module.Database"]
+	path = modules/Module.Database
+	url = https://github.com/codex-alchemist-dev/Module.Database.git
+[submodule "modules/Database.Module.Postgres"]
+	path = modules/Database.Module.Postgres
+	url = https://github.com/codex-alchemist-dev/Database.Module.Postgres.git
