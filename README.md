@@ -9,7 +9,7 @@ Clone with submodules: `git clone --recurse-submodules https://github.com/codex-
 | `Cdax.Core` | [Cdax.Core](https://github.com/codex-alchemist-dev/Cdax.Core) | Kernel: Principal and Scope types, module manifest, dependency ordering | Extracted, pushed |
 | `Module.Aludel` | [Module.Aludel](https://github.com/codex-alchemist-dev/Module.Aludel) | Secret store: per-scope data keys under a KEK, checked and audited access | Extracted, pushed |
 | `Module.Annales` | [Module.Annales](https://github.com/codex-alchemist-dev/Module.Annales) | Program logging contract: structured records, tiers, rotation, redaction, retention, live tail, line reader (v0.1.0) | Extracted, pushed |
-| `Module.Backup` | [Module.Backup](https://github.com/codex-alchemist-dev/Module.Backup) | Backup contracts, retention rules, bundle manifests, integrity checks | Extracted, pushed |
+| `Module.Backup` | [Module.Backup](https://github.com/codex-alchemist-dev/Module.Backup) | Backup contracts, retention rules, bundle manifests, integrity checks (namespace `Cdax.Backup`; net10 and net11; v0.1.0 for Bazaar and Resibo) | v0.1.0, consumed by Bazaar |
 | `Module.Blob` | [Module.Blob](https://github.com/codex-alchemist-dev/Module.Blob) | Content-addressed blob store (SHA-256 ids, chunked uploads) | Extracted, pushed |
 | `Module.Conduit` | [Module.Conduit](https://github.com/codex-alchemist-dev/Module.Conduit) | Remote-connectivity contracts: LAN discovery, offers, relay framing, key pinning | Extracted, pushed |
 | `Module.Constellation` | [Module.Constellation](https://github.com/codex-alchemist-dev/Module.Constellation) | 2D graph renderer: scene, camera, LOD, tiling, frame pacing | Extracted, pushed |
