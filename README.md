@@ -17,7 +17,7 @@ Clone with submodules: `git clone --recurse-submodules https://github.com/codex-
 | `Module.Jobs` | [Module.Jobs](https://github.com/codex-alchemist-dev/Module.Jobs) | Background job queue with leases, retries and recurring jobs | Extracted, pushed |
 | `Module.Kodo` | [Module.Kodo](https://github.com/codex-alchemist-dev/Module.Kodo) | Health module: component state scoring and tamper-evident journal | Extracted, pushed |
 | `Module.Notifications` | [Module.Notifications](https://github.com/codex-alchemist-dev/Module.Notifications) | Channel-neutral notifications: registry, typed failures, atomic sends, content-free wakes, approval decisions; net10 and net11 | v0.1.0, merged (design doc 94 PROPOSED) |
-| `Module.Ouroboros` | [Module.Ouroboros](https://github.com/codex-alchemist-dev/Module.Ouroboros) | Release versions, update decisions and package verification contracts | Extracted, pushed |
+| `Module.Ouroboros` | [Module.Ouroboros](https://github.com/codex-alchemist-dev/Module.Ouroboros) | Release versions, update decisions and package verification contracts (namespace `Cdax.Ouroboros`; net10 and net11; net12 advisory) | Hardening PR open (Module.Ouroboros #1); v0.1.0 tag pending |
 | `Module.Rubedo` | [Module.Rubedo](https://github.com/codex-alchemist-dev/Module.Rubedo) | Declarative expression language: lexer, parser, type checker, evaluator | Extracted, pushed |
 | `Module.Settings` | [Module.Settings](https://github.com/codex-alchemist-dev/Module.Settings) | Typed, scoped settings registry with validation and approval tiers | Extracted, pushed |
 | `Module.Setup` | [Module.Setup](https://github.com/codex-alchemist-dev/Module.Setup) | Headless setup plan model, validation, secret-reference and template rules | Extracted, pushed |
