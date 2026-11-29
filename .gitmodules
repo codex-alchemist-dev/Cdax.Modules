@@ -1,0 +1,63 @@
+[submodule "modules/Cdax.Core"]
+	path = modules/Cdax.Core
+	url = https://github.com/codex-alchemist-dev/Cdax.Core.git
+[submodule "modules/Module.Aludel"]
+	path = modules/Module.Aludel
+	url = https://github.com/codex-alchemist-dev/Module.Aludel.git
+[submodule "modules/Module.Annales"]
+	path = modules/Module.Annales
+	url = https://github.com/codex-alchemist-dev/Module.Annales.git
+[submodule "modules/Module.Backup"]
+	path = modules/Module.Backup
+	url = https://github.com/codex-alchemist-dev/Module.Backup.git
+[submodule "modules/Module.Blob"]
+	path = modules/Module.Blob
+	url = https://github.com/codex-alchemist-dev/Module.Blob.git
+[submodule "modules/Module.Conduit"]
+	path = modules/Module.Conduit
+	url = https://github.com/codex-alchemist-dev/Module.Conduit.git
+[submodule "modules/Module.Constellation"]
+	path = modules/Module.Constellation
+	url = https://github.com/codex-alchemist-dev/Module.Constellation.git
+[submodule "modules/Module.Identity"]
+	path = modules/Module.Identity
+	url = https://github.com/codex-alchemist-dev/Module.Identity.git
+[submodule "modules/Module.Jobs"]
+	path = modules/Module.Jobs
+	url = https://github.com/codex-alchemist-dev/Module.Jobs.git
+[submodule "modules/Module.Kodo"]
+	path = modules/Module.Kodo
+	url = https://github.com/codex-alchemist-dev/Module.Kodo.git
+[submodule "modules/Module.Notifications"]
+	path = modules/Module.Notifications
+	url = https://github.com/codex-alchemist-dev/Module.Notifications.git
+[submodule "modules/Module.Ouroboros"]
+	path = modules/Module.Ouroboros
+	url = https://github.com/codex-alchemist-dev/Module.Ouroboros.git
+[submodule "modules/Module.Rubedo"]
+	path = modules/Module.Rubedo
+	url = https://github.com/codex-alchemist-dev/Module.Rubedo.git
+[submodule "modules/Module.Settings"]
+	path = modules/Module.Settings
+	url = https://github.com/codex-alchemist-dev/Module.Settings.git
+[submodule "modules/Module.Setup"]
+	path = modules/Module.Setup
+	url = https://github.com/codex-alchemist-dev/Module.Setup.git
+[submodule "modules/Module.Status"]
+	path = modules/Module.Status
+	url = https://github.com/codex-alchemist-dev/Module.Status.git
+[submodule "modules/Module.Tabula"]
+	path = modules/Module.Tabula
+	url = https://github.com/codex-alchemist-dev/Module.Tabula.git
+[submodule "modules/Module.Telemetry"]
+	path = modules/Module.Telemetry
+	url = https://github.com/codex-alchemist-dev/Module.Telemetry.git
+[submodule "modules/Module.Testing"]
+	path = modules/Module.Testing
+	url = https://github.com/codex-alchemist-dev/Module.Testing.git
+[submodule "modules/Module.Portability"]
+	path = modules/Module.Portability
+	url = https://github.com/codex-alchemist-dev/Module.Portability.git
+[submodule "modules/Module.Screening"]
+	path = modules/Module.Screening
+	url = https://github.com/codex-alchemist-dev/Module.Screening.git

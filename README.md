@@ -1,0 +1,31 @@
+# Cdax.Modules
+
+Catalogue of the CDAX module repositories. Each module is a git submodule under `modules/`.
+
+Clone with submodules: `git clone --recurse-submodules https://github.com/codex-alchemist-dev/Cdax.Modules.git`
+
+| Module | Repository | Description | Status |
+|---|---|---|---|
+| `Cdax.Core` | [Cdax.Core](https://github.com/codex-alchemist-dev/Cdax.Core) | Kernel: Principal and Scope types, module manifest, dependency ordering | Extracted, pushed |
+| `Module.Aludel` | [Module.Aludel](https://github.com/codex-alchemist-dev/Module.Aludel) | Secret store: per-scope data keys under a KEK, checked and audited access | Extracted, pushed |
+| `Module.Annales` | [Module.Annales](https://github.com/codex-alchemist-dev/Module.Annales) | Program logging contract: structured records, tiers, rotation, redaction | Extracted, pushed |
+| `Module.Backup` | [Module.Backup](https://github.com/codex-alchemist-dev/Module.Backup) | Backup contracts, retention rules, bundle manifests, integrity checks | Extracted, pushed |
+| `Module.Blob` | [Module.Blob](https://github.com/codex-alchemist-dev/Module.Blob) | Content-addressed blob store (SHA-256 ids, chunked uploads) | Extracted, pushed |
+| `Module.Conduit` | [Module.Conduit](https://github.com/codex-alchemist-dev/Module.Conduit) | Remote-connectivity contracts: LAN discovery, offers, relay framing, key pinning | Extracted, pushed |
+| `Module.Constellation` | [Module.Constellation](https://github.com/codex-alchemist-dev/Module.Constellation) | 2D graph renderer: scene, camera, LOD, tiling, frame pacing | Extracted, pushed |
+| `Module.Identity` | [Module.Identity](https://github.com/codex-alchemist-dev/Module.Identity) | Sign-in handoff codes, passkey (WebAuthn) ports, access-token callers | Extracted, pushed |
+| `Module.Jobs` | [Module.Jobs](https://github.com/codex-alchemist-dev/Module.Jobs) | Background job queue with leases, retries and recurring jobs | Extracted, pushed |
+| `Module.Kodo` | [Module.Kodo](https://github.com/codex-alchemist-dev/Module.Kodo) | Health module: component state scoring and tamper-evident journal | Extracted, pushed |
+| `Module.Notifications` | [Module.Notifications](https://github.com/codex-alchemist-dev/Module.Notifications) | Channel-neutral notifications: registry, content-free wakes, approval cards | Extracted, pushed (design doc 94 PROPOSED) |
+| `Module.Ouroboros` | [Module.Ouroboros](https://github.com/codex-alchemist-dev/Module.Ouroboros) | Release versions, update decisions and package verification contracts | Extracted, pushed |
+| `Module.Rubedo` | [Module.Rubedo](https://github.com/codex-alchemist-dev/Module.Rubedo) | Declarative expression language: lexer, parser, type checker, evaluator | Extracted, pushed |
+| `Module.Settings` | [Module.Settings](https://github.com/codex-alchemist-dev/Module.Settings) | Typed, scoped settings registry with validation and approval tiers | Extracted, pushed |
+| `Module.Setup` | [Module.Setup](https://github.com/codex-alchemist-dev/Module.Setup) | Headless setup plan model, validation, secret-reference and template rules | Extracted, pushed |
+| `Module.Status` | [Module.Status](https://github.com/codex-alchemist-dev/Module.Status) | Health and status vocabulary: named checks, overall state, status text | Extracted, pushed |
+| `Module.Tabula` | [Module.Tabula](https://github.com/codex-alchemist-dev/Module.Tabula) | Tamper-evident audit log: hash chains, verifier, retention policy | Extracted, pushed |
+| `Module.Telemetry` | [Module.Telemetry](https://github.com/codex-alchemist-dev/Module.Telemetry) | Crash and telemetry logic: consent, fingerprinting, grouping, redaction | Extracted, pushed |
+| `Module.Testing` | [Module.Testing](https://github.com/codex-alchemist-dev/Module.Testing) | Shared test kit: seeds, deterministic ids, fake clock | Extracted, pushed |
+| `Module.Portability` | [Module.Portability](https://github.com/codex-alchemist-dev/Module.Portability) | Portability module (placeholder README, no code yet) | Planned |
+| `Module.Screening` | [Module.Screening](https://github.com/codex-alchemist-dev/Module.Screening) | Screening module (placeholder, design doc 73 PROPOSED) | Planned |
+
+Licence: AGPL-3.0-only, copyright The Bazaar Authors. Module repos may state their own module-exception terms in their README.
